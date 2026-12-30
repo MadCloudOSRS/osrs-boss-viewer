@@ -4,16 +4,9 @@ Every Old School RuneScape boss, with its phases and looks, as an animated 3D mo
 step through its animations frame by frame and copy the address to share what is on screen. The list can be searched,
 and filtered on the kind of boss.
 
-## Run it locally
+**Open it here: <https://madcloudosrs.github.io/osrs-boss-viewer/>**
 
-The site in `docs/` is static and has no dependencies, but a browser only loads it from a web server:
-
-```sh
-python3 -m http.server --directory docs
-```
-
-Then open <http://localhost:8000>. It needs a browser with WebGL and `DecompressionStream`: Chrome 108, Firefox 113,
-Safari 16.4 or newer.
+It needs a browser with WebGL and `DecompressionStream`: Chrome 108, Firefox 113, Safari 16.4 or newer.
 
 ## Update it after a game update
 
