@@ -1,0 +1,4326 @@
+{
+ "Abomination": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Abomination",
+    "version": "",
+    "ids": [
+     8260,
+     8261,
+     8262
+    ]
+   }
+  ]
+ },
+ "Abyssal Sire": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Abyssal Sire",
+    "version": "Phase 3 (stage 2)",
+    "ids": [
+     5908
+    ]
+   },
+   {
+    "name": "Abyssal Sire",
+    "version": "Phase 1",
+    "ids": [
+     5886,
+     5887,
+     5888
+    ]
+   },
+   {
+    "name": "Abyssal Sire",
+    "version": "Phase 2",
+    "ids": [
+     5889,
+     5890
+    ]
+   },
+   {
+    "name": "Abyssal Sire",
+    "version": "Phase 3 (stage 1)",
+    "ids": [
+     5891
+    ]
+   }
+  ]
+ },
+ "Agrith Naar": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Agrith Naar",
+    "version": "",
+    "ids": [
+     911
+    ]
+   }
+  ]
+ },
+ "Agrith-Na-Na": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Agrith-Na-Na",
+    "version": "",
+    "ids": [
+     4880
+    ]
+   }
+  ]
+ },
+ "Ahrim the Blighted": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Ahrim the Blighted",
+    "version": "",
+    "ids": [
+     1672
+    ]
+   }
+  ]
+ },
+ "Akkha": {
+  "section": "Tombs of Amascut",
+  "versions": [
+   {
+    "name": "Akkha",
+    "version": "",
+    "ids": [
+     11789,
+     11790,
+     11791,
+     11792,
+     11793,
+     11794,
+     11795,
+     11796
+    ]
+   }
+  ]
+ },
+ "Akkha's Shadow": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Akkha's Shadow",
+    "version": "",
+    "ids": [
+     11797,
+     11798,
+     11799
+    ]
+   }
+  ]
+ },
+ "Alchemical Hydra": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Alchemical Hydra",
+    "version": "Serpentine",
+    "ids": [
+     8615,
+     8616
+    ]
+   },
+   {
+    "name": "Alchemical Hydra",
+    "version": "Electric",
+    "ids": [
+     8619,
+     8617
+    ]
+   },
+   {
+    "name": "Alchemical Hydra",
+    "version": "Extinguished",
+    "ids": [
+     8621,
+     8622
+    ]
+   },
+   {
+    "name": "Alchemical Hydra",
+    "version": "Fire",
+    "ids": [
+     8620,
+     8618
+    ]
+   }
+  ]
+ },
+ "Amoxliatl": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Amoxliatl",
+    "version": "Quest",
+    "ids": [
+     13686
+    ]
+   },
+   {
+    "name": "Amoxliatl",
+    "version": "Post-quest",
+    "ids": [
+     13685
+    ]
+   }
+  ]
+ },
+ "Ancient Guardian": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ancient Guardian",
+    "version": "Golem",
+    "ids": [
+     10654,
+     10665
+    ]
+   },
+   {
+    "name": "Rubble",
+    "version": "Rubble",
+    "ids": [
+     10666
+    ]
+   }
+  ]
+ },
+ "Ancient Guardian (Desert Treasure II)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ancient Guardian",
+    "version": "",
+    "ids": [
+     12336,
+     12337
+    ]
+   }
+  ]
+ },
+ "Araxxor": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Araxxor",
+    "version": "In combat",
+    "ids": [
+     13668
+    ]
+   },
+   {
+    "name": "Araxxor",
+    "version": "Enraged",
+    "ids": [
+     13668
+    ]
+   }
+  ]
+ },
+ "Archive Guardian": {
+  "section": "The Fractured Archive",
+  "versions": [
+   {
+    "name": "Archive Guardian",
+    "version": "Grounded",
+    "ids": [
+     16660
+    ]
+   },
+   {
+    "name": "Archive Guardian",
+    "version": "Flying",
+    "ids": [
+     16659
+    ]
+   }
+  ]
+ },
+ "Arianwyn": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Arianwyn",
+    "version": "",
+    "ids": [
+     8865,
+     9248
+    ]
+   }
+  ]
+ },
+ "Arrav": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Arrav",
+    "version": "",
+    "ids": [
+     14132
+    ]
+   }
+  ]
+ },
+ "Arrg": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Arrg",
+    "version": "",
+    "ids": [
+     643,
+     642
+    ]
+   }
+  ]
+ },
+ "Artio": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Artio",
+    "version": "",
+    "ids": [
+     11992
+    ]
+   }
+  ]
+ },
+ "Arzinian Avatar of Magic": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Arzinian Avatar of Magic",
+    "version": "Level 125",
+    "ids": [
+     1234
+    ]
+   },
+   {
+    "name": "Arzinian Avatar of Magic",
+    "version": "Level 75",
+    "ids": [
+     1235
+    ]
+   },
+   {
+    "name": "Arzinian Avatar of Magic",
+    "version": "Invincible",
+    "ids": [
+     1233
+    ]
+   }
+  ]
+ },
+ "Arzinian Avatar of Ranging": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Arzinian Avatar of Ranging",
+    "version": "Level 125",
+    "ids": [
+     1231
+    ]
+   },
+   {
+    "name": "Arzinian Avatar of Ranging",
+    "version": "Level 75",
+    "ids": [
+     1232
+    ]
+   },
+   {
+    "name": "Arzinian Avatar of Ranging",
+    "version": "Invincible",
+    "ids": [
+     1230
+    ]
+   }
+  ]
+ },
+ "Arzinian Avatar of Strength": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Arzinian Avatar of Strength",
+    "version": "Level 125",
+    "ids": [
+     1228
+    ]
+   },
+   {
+    "name": "Arzinian Avatar of Strength",
+    "version": "Level 75",
+    "ids": [
+     1229
+    ]
+   },
+   {
+    "name": "Arzinian Avatar of Strength",
+    "version": "Invincible",
+    "ids": [
+     1227
+    ]
+   }
+  ]
+ },
+ "Assassin": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Assassin",
+    "version": "",
+    "ids": [
+     12062
+    ]
+   }
+  ]
+ },
+ "Augur Metzli": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Augur Metzli",
+    "version": "",
+    "ids": [
+     14318
+    ]
+   },
+   {
+    "name": "Augur Metzli",
+    "version": "",
+    "ids": [
+     14313
+    ]
+   }
+  ]
+ },
+ "Ba-Ba": {
+  "section": "Tombs of Amascut",
+  "versions": [
+   {
+    "name": "Ba-Ba",
+    "version": "",
+    "ids": [
+     11778,
+     11779,
+     11780
+    ]
+   }
+  ]
+ },
+ "Baby Roc": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Baby Roc",
+    "version": "",
+    "ids": [
+     762
+    ]
+   }
+  ]
+ },
+ "Balance Elemental": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Balance Elemental",
+    "version": "Ranged",
+    "ids": [
+     13528
+    ]
+   },
+   {
+    "name": "Balance Elemental",
+    "version": "Melee",
+    "ids": [
+     13529
+    ]
+   },
+   {
+    "name": "Balance Elemental",
+    "version": "Magic",
+    "ids": [
+     13530
+    ]
+   }
+  ]
+ },
+ "Barrelchest": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Barrelchest",
+    "version": "",
+    "ids": [
+     600
+    ]
+   }
+  ]
+ },
+ "Big Snake": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Big Snake",
+    "version": "",
+    "ids": [
+     2978
+    ]
+   }
+  ]
+ },
+ "Black Eye Bethel": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Black Eye Bethel",
+    "version": "Steel scimitar",
+    "ids": [
+     15025
+    ]
+   },
+   {
+    "name": "Black Eye Bethel",
+    "version": "Dragon scimitar",
+    "ids": [
+     15025
+    ]
+   },
+   {
+    "name": "Black Eye Bethel",
+    "version": "Rune scimitar",
+    "ids": [
+     15025
+    ]
+   }
+  ]
+ },
+ "Black Knight Titan": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Black Knight Titan",
+    "version": "",
+    "ids": [
+     4067
+    ]
+   }
+  ]
+ },
+ "Black demon": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Black demon",
+    "version": "Level 184",
+    "ids": [
+     7242
+    ]
+   },
+   {
+    "name": "Black demon",
+    "version": "Level 172",
+    "ids": [
+     240,
+     2048,
+     2049,
+     2050,
+     2051,
+     2052,
+     5874,
+     5875,
+     5876,
+     5877
+    ]
+   },
+   {
+    "name": "Black demon",
+    "version": "Level 188",
+    "ids": [
+     7874,
+     7875,
+     7876
+    ]
+   },
+   {
+    "name": "Black demon",
+    "version": "Level 178",
+    "ids": [
+     7243
+    ]
+   }
+  ]
+ },
+ "Black demon (The Grand Tree)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Black demon",
+    "version": "",
+    "ids": [
+     1432
+    ]
+   }
+  ]
+ },
+ "Black golem": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Black golem",
+    "version": "",
+    "ids": [
+     4742
+    ]
+   }
+  ]
+ },
+ "Blood Moon": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Blood Moon",
+    "version": "",
+    "ids": [
+     13011
+    ]
+   }
+  ]
+ },
+ "Blue Moon": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Blue Moon",
+    "version": "",
+    "ids": [
+     13013
+    ]
+   }
+  ]
+ },
+ "Bork": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Bork",
+    "version": "",
+    "ids": [
+     16640
+    ]
+   }
+  ]
+ },
+ "Bouncer": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Bouncer",
+    "version": "",
+    "ids": [
+     1224
+    ]
+   }
+  ]
+ },
+ "Bouncer (ghost)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Bouncer",
+    "version": "",
+    "ids": [
+     3508,
+     3509
+    ]
+   }
+  ]
+ },
+ "Branda the Fire Queen": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Branda the Fire Queen",
+    "version": "",
+    "ids": [
+     12596
+    ]
+   }
+  ]
+ },
+ "Brutus": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Bull",
+    "version": "Quest",
+    "ids": [
+     15625
+    ]
+   },
+   {
+    "name": "Brutus",
+    "version": "Charging",
+    "ids": [
+     15627
+    ]
+   },
+   {
+    "name": "Brutus",
+    "version": "Post-quest",
+    "ids": [
+     15626
+    ]
+   }
+  ]
+ },
+ "Bryophyta": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Bryophyta",
+    "version": "",
+    "ids": [
+     8195
+    ]
+   }
+  ]
+ },
+ "Callisto": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Callisto",
+    "version": "",
+    "ids": [
+     6609
+    ]
+   }
+  ]
+ },
+ "Calvar'ion": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Calvar'ion",
+    "version": "Normal",
+    "ids": [
+     11993
+    ]
+   },
+   {
+    "name": "Calvar'ion",
+    "version": "Enraged",
+    "ids": [
+     11994
+    ]
+   }
+  ]
+ },
+ "Cerberus": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Cerberus",
+    "version": "",
+    "ids": [
+     5862,
+     5863,
+     5866
+    ]
+   }
+  ]
+ },
+ "Chaos Elemental": {
+  "section": "Wilderness bosses",
+  "versions": [
+   {
+    "name": "Chaos Elemental",
+    "version": "",
+    "ids": [
+     2054
+    ]
+   }
+  ]
+ },
+ "Chaos Fanatic": {
+  "section": "Wilderness bosses",
+  "versions": [
+   {
+    "name": "Chaos Fanatic",
+    "version": "",
+    "ids": [
+     6619
+    ]
+   }
+  ]
+ },
+ "Chimalli": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Chimalli",
+    "version": "",
+    "ids": [
+     14362
+    ]
+   }
+  ]
+ },
+ "Chronozon": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Chronozon",
+    "version": "",
+    "ids": [
+     4987
+    ]
+   }
+  ]
+ },
+ "Colossal Chocco Chicken": {
+  "section": "Event bosses",
+  "versions": [
+   {
+    "name": "Colossal Chocco Chicken",
+    "version": "Rainbow",
+    "ids": []
+   },
+   {
+    "name": "Colossal Chocco Chicken",
+    "version": "Red",
+    "ids": []
+   },
+   {
+    "name": "Colossal Chocco Chicken",
+    "version": "Blue",
+    "ids": []
+   },
+   {
+    "name": "Colossal Chocco Chicken",
+    "version": "Green",
+    "ids": []
+   }
+  ]
+ },
+ "Commander Zilyana": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Commander Zilyana",
+    "version": "",
+    "ids": [
+     2205
+    ]
+   }
+  ]
+ },
+ "Corporeal Beast": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Corporeal Beast",
+    "version": "",
+    "ids": [
+     319
+    ]
+   }
+  ]
+ },
+ "Corrupt Lizardman": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Corrupt Lizardman",
+    "version": "",
+    "ids": [
+     8000
+    ]
+   }
+  ]
+ },
+ "Corrupted Hunllef": {
+  "section": "Minigame bosses",
+  "versions": [
+   {
+    "name": "Corrupted Hunllef",
+    "version": "",
+    "ids": [
+     9035,
+     9036,
+     9037,
+     9038
+    ]
+   }
+  ]
+ },
+ "Count Draynor": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Count Draynor",
+    "version": "",
+    "ids": [
+     3481,
+     3482
+    ]
+   }
+  ]
+ },
+ "Crazy archaeologist": {
+  "section": "Wilderness bosses",
+  "versions": [
+   {
+    "name": "Crazy archaeologist",
+    "version": "",
+    "ids": [
+     6618
+    ]
+   }
+  ]
+ },
+ "Crystalline Hunllef": {
+  "section": "Minigame bosses",
+  "versions": [
+   {
+    "name": "Crystalline Hunllef",
+    "version": "",
+    "ids": [
+     9021,
+     9022,
+     9023,
+     9024
+    ]
+   }
+  ]
+ },
+ "Culinaromancer": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Culinaromancer",
+    "version": "",
+    "ids": [
+     3400,
+     4849,
+     4872,
+     4873,
+     4874,
+     4875,
+     4876,
+     4877,
+     4878,
+     4879
+    ]
+   }
+  ]
+ },
+ "Cuthbert, Lord of Dread": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Cuthbert, Lord of Dread",
+    "version": "",
+    "ids": [
+     12957
+    ]
+   }
+  ]
+ },
+ "Dad": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Dad",
+    "version": "",
+    "ids": [
+     4130
+    ]
+   }
+  ]
+ },
+ "Dagannoth Prime": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Dagannoth Prime",
+    "version": "",
+    "ids": [
+     2266
+    ]
+   }
+  ]
+ },
+ "Dagannoth Rex": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Dagannoth Rex",
+    "version": "",
+    "ids": [
+     2267
+    ]
+   }
+  ]
+ },
+ "Dagannoth Supreme": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Dagannoth Supreme",
+    "version": "",
+    "ids": [
+     2265
+    ]
+   }
+  ]
+ },
+ "Dagannoth mother": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Dagannoth mother",
+    "version": "",
+    "ids": [
+     980,
+     981,
+     982,
+     983,
+     984,
+     985,
+     986,
+     987,
+     988
+    ]
+   }
+  ]
+ },
+ "Dagon'hai Elder": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Dagon'hai Elder",
+    "version": "",
+    "ids": [
+     16643,
+     16644
+    ]
+   }
+  ]
+ },
+ "Dagon'hai Monk": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Dagon'hai Monk",
+    "version": "Book",
+    "ids": [
+     16647,
+     16648
+    ]
+   },
+   {
+    "name": "Dagon'hai Monk",
+    "version": "Staff",
+    "ids": [
+     16645,
+     16646
+    ]
+   }
+  ]
+ },
+ "Damis": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Damis",
+    "version": "Second form",
+    "ids": [
+     683
+    ]
+   },
+   {
+    "name": "Damis",
+    "version": "First form",
+    "ids": [
+     682
+    ]
+   }
+  ]
+ },
+ "Dawn": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Dawn",
+    "version": "",
+    "ids": [
+     7852,
+     7853,
+     7884,
+     7885
+    ]
+   }
+  ]
+ },
+ "Delrith": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Delrith",
+    "version": "",
+    "ids": [
+     5079
+    ]
+   }
+  ]
+ },
+ "Demonic Brutus": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Demonic Brutus",
+    "version": "Brutus",
+    "ids": [
+     15628
+    ]
+   },
+   {
+    "name": "Demonic Brutus",
+    "version": "Ghost",
+    "ids": [
+     15629
+    ]
+   }
+  ]
+ },
+ "Deranged archaeologist": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Deranged archaeologist",
+    "version": "",
+    "ids": [
+     7806
+    ]
+   }
+  ]
+ },
+ "Derwen": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Derwen",
+    "version": "",
+    "ids": [
+     7513,
+     7859
+    ]
+   }
+  ]
+ },
+ "Dessourt": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Dessourt",
+    "version": "",
+    "ids": [
+     4883
+    ]
+   }
+  ]
+ },
+ "Dessous": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Dessous",
+    "version": "",
+    "ids": [
+     3459,
+     3460
+    ]
+   }
+  ]
+ },
+ "Dharok the Wretched": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Dharok the Wretched",
+    "version": "",
+    "ids": [
+     1673
+    ]
+   }
+  ]
+ },
+ "Doom of Mokhaiotl": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 2",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 4",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 8",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 3",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 7",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 1",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 5",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Deep Delve",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl",
+    "version": "Delve 6",
+    "ids": [
+     14707
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 2",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 4",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 8",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 3",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 7",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 1",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 5",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Deep Delve",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Shielded)",
+    "version": "Delve 6",
+    "ids": [
+     14708
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Burrowed)",
+    "version": "Delve 7",
+    "ids": [
+     14709
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Burrowed)",
+    "version": "Delve 5",
+    "ids": [
+     14709
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Burrowed)",
+    "version": "Delve 8",
+    "ids": [
+     14709
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Burrowed)",
+    "version": "Deep Delve",
+    "ids": [
+     14709
+    ]
+   },
+   {
+    "name": "Doom of Mokhaiotl (Burrowed)",
+    "version": "Delve 6",
+    "ids": [
+     14709
+    ]
+   }
+  ]
+ },
+ "Dreadnoth the Jellied": {
+  "section": "The Fractured Archive",
+  "versions": [
+   {
+    "name": "Dreadnoth the Jellied",
+    "version": "",
+    "ids": [
+     16665
+    ]
+   }
+  ]
+ },
+ "Duke Sucellus": {
+  "section": "The Forgotten Four",
+  "versions": [
+   {
+    "name": "Duke Sucellus",
+    "version": "Defeated",
+    "ids": [
+     12192,
+     12196
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Asleep",
+    "ids": [
+     12166,
+     12167
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Awake",
+    "ids": [
+     12191
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Defeated",
+    "ids": [
+     12192,
+     12196
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Asleep",
+    "ids": [
+     12166,
+     12167
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Awake",
+    "ids": [
+     12191
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Awake",
+    "ids": [
+     12195
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Asleep",
+    "ids": [
+     12193,
+     12194
+    ]
+   },
+   {
+    "name": "Duke Sucellus",
+    "version": "Defeated",
+    "ids": [
+     12196
+    ]
+   }
+  ]
+ },
+ "Durial321": {
+  "section": "Event bosses",
+  "versions": [
+   {
+    "name": "Durial321",
+    "version": "",
+    "ids": []
+   }
+  ]
+ },
+ "Dusk": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Dusk",
+    "version": "Second form",
+    "ids": [
+     7887,
+     7888,
+     7889
+    ]
+   },
+   {
+    "name": "Dusk",
+    "version": "First form",
+    "ids": [
+     7851,
+     7854,
+     7855,
+     7882,
+     7883,
+     7886
+    ]
+   }
+  ]
+ },
+ "Eclipse Moon": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Eclipse Moon",
+    "version": "Clone",
+    "ids": [
+     13012
+    ]
+   },
+   {
+    "name": "Eclipse Moon",
+    "version": "Regular",
+    "ids": [
+     13012
+    ]
+   }
+  ]
+ },
+ "Eldric the Ice King": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Eldric the Ice King",
+    "version": "",
+    "ids": [
+     14147
+    ]
+   }
+  ]
+ },
+ "Elidinis' Warden": {
+  "section": "Tombs of Amascut",
+  "versions": [
+   {
+    "name": "Elidinis' Warden",
+    "version": "Core-ejected",
+    "ids": [
+     11755
+    ]
+   },
+   {
+    "name": "Elidinis' Warden",
+    "version": "Active",
+    "ids": [
+     11753,
+     11754
+    ]
+   },
+   {
+    "name": "Elidinis' Warden",
+    "version": "Enraged",
+    "ids": [
+     11761
+    ]
+   },
+   {
+    "name": "Elidinis' Warden",
+    "version": "Invulnerable",
+    "ids": [
+     11763
+    ]
+   },
+   {
+    "name": "Elidinis' Warden",
+    "version": "Damaged",
+    "ids": [
+     11761
+    ]
+   }
+  ]
+ },
+ "Elvarg": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Elvarg",
+    "version": "",
+    "ids": [
+     817
+    ]
+   }
+  ]
+ },
+ "Emissary Enforcer": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Emissary Enforcer",
+    "version": "",
+    "ids": [
+     14268
+    ]
+   }
+  ]
+ },
+ "Ennius Tullus": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ennius Tullus",
+    "version": "",
+    "ids": [
+     14331,
+     14332
+    ]
+   }
+  ]
+ },
+ "Enormous Tentacle": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Enormous Tentacle",
+    "version": "Enormous Tentacle",
+    "ids": [
+     5535
+    ]
+   },
+   {
+    "name": "Whirlpool",
+    "version": "Whirlpool",
+    "ids": [
+     5534
+    ]
+   }
+  ]
+ },
+ "Essyllt": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Essyllt",
+    "version": "",
+    "ids": [
+     8847,
+     8871,
+     8872,
+     8950,
+     9016
+    ]
+   }
+  ]
+ },
+ "Evelot": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Evelot",
+    "version": "",
+    "ids": [
+     12047
+    ]
+   }
+  ]
+ },
+ "Evil Chicken (Recipe for Disaster)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Evil Chicken",
+    "version": "",
+    "ids": [
+     1870
+    ]
+   }
+  ]
+ },
+ "Evil spirit": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Evil spirit",
+    "version": "",
+    "ids": [
+     625
+    ]
+   }
+  ]
+ },
+ "Ezekiel": {
+  "section": "The Fractured Archive",
+  "versions": [
+   {
+    "name": "Ezekiel",
+    "version": "",
+    "ids": [
+     16652
+    ]
+   }
+  ]
+ },
+ "Fareed": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Fareed",
+    "version": "",
+    "ids": [
+     3456
+    ]
+   }
+  ]
+ },
+ "Flambeed": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Flambeed",
+    "version": "",
+    "ids": [
+     4881
+    ]
+   }
+  ]
+ },
+ "Fragment of Seren": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Fragment of Seren",
+    "version": "",
+    "ids": [
+     8917,
+     8918,
+     8919,
+     8920
+    ]
+   }
+  ]
+ },
+ "Gadderanks": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Gadderanks",
+    "version": "",
+    "ids": [
+     4483,
+     4484,
+     4485,
+     9635
+    ]
+   }
+  ]
+ },
+ "Galvek": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Galvek",
+    "version": "Air",
+    "ids": [
+     8097
+    ]
+   },
+   {
+    "name": "Galvek",
+    "version": "Fire",
+    "ids": [
+     8094,
+     8095,
+     8177
+    ]
+   },
+   {
+    "name": "Galvek",
+    "version": "Earth",
+    "ids": [
+     8098,
+     8178,
+     8179
+    ]
+   },
+   {
+    "name": "Galvek",
+    "version": "Water",
+    "ids": [
+     8096
+    ]
+   }
+  ]
+ },
+ "Gelatinnoth Mother": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Gelatinnoth Mother",
+    "version": "",
+    "ids": [
+     4884,
+     4885,
+     4886,
+     4887,
+     4888,
+     4889
+    ]
+   }
+  ]
+ },
+ "Gemstone Crab": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Gemstone Crab",
+    "version": "",
+    "ids": [
+     14779
+    ]
+   }
+  ]
+ },
+ "General Danknuck": {
+  "section": "Event bosses",
+  "versions": [
+   {
+    "name": "General Danknuck",
+    "version": "",
+    "ids": []
+   }
+  ]
+ },
+ "General Graardor": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "General Graardor",
+    "version": "",
+    "ids": [
+     2215
+    ]
+   }
+  ]
+ },
+ "General Khazard": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "General Khazard",
+    "version": "",
+    "ids": [
+     1213,
+     12025,
+     12026,
+     12027,
+     12054,
+     12055,
+     12056,
+     12057,
+     12058,
+     12059
+    ]
+   }
+  ]
+ },
+ "Giant Mole": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Giant Mole",
+    "version": "",
+    "ids": [
+     5779
+    ]
+   }
+  ]
+ },
+ "Giant Roc": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Giant Roc",
+    "version": "",
+    "ids": [
+     763
+    ]
+   }
+  ]
+ },
+ "Giant Scarab": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Giant Scarab",
+    "version": "",
+    "ids": [
+     797,
+     798
+    ]
+   }
+  ]
+ },
+ "Giant Sea Snake": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Giant Sea Snake",
+    "version": "",
+    "ids": [
+     1101
+    ]
+   }
+  ]
+ },
+ "Glod": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Glod",
+    "version": "",
+    "ids": [
+     5129
+    ]
+   }
+  ]
+ },
+ "Glough": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Glough",
+    "version": "",
+    "ids": [
+     7101,
+     7102,
+     7103
+    ]
+   }
+  ]
+ },
+ "Golem guard": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Golem guard",
+    "version": "",
+    "ids": [
+     14125
+    ]
+   }
+  ]
+ },
+ "Great Olm": {
+  "section": "Chambers of Xeric",
+  "versions": [
+   {
+    "name": "Great Olm",
+    "version": "Head (Challenge Mode)",
+    "ids": [
+     7551,
+     7554
+    ]
+   },
+   {
+    "name": "Great Olm",
+    "version": "Head (Normal)",
+    "ids": [
+     7551,
+     7554
+    ]
+   },
+   {
+    "name": "Great Olm (Left claw)",
+    "version": "Left claw (Normal)",
+    "ids": [
+     7552,
+     7555
+    ]
+   },
+   {
+    "name": "Great Olm (Left claw)",
+    "version": "Left claw (Challenge Mode)",
+    "ids": [
+     7552,
+     7555
+    ]
+   },
+   {
+    "name": "Great Olm (Right claw)",
+    "version": "Right claw (Normal)",
+    "ids": [
+     7550,
+     7553
+    ]
+   },
+   {
+    "name": "Great Olm (Right claw)",
+    "version": "Right claw (Challenge Mode)",
+    "ids": [
+     7550,
+     7553
+    ]
+   }
+  ]
+ },
+ "Grey golem": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Grey golem",
+    "version": "",
+    "ids": [
+     4744
+    ]
+   }
+  ]
+ },
+ "Guthan the Infested": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Guthan the Infested",
+    "version": "",
+    "ids": [
+     1674
+    ]
+   }
+  ]
+ },
+ "Headless Beast": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Headless Beast",
+    "version": "",
+    "ids": [
+     10506
+    ]
+   }
+  ]
+ },
+ "Hespori": {
+  "section": "Sporadic bosses",
+  "versions": [
+   {
+    "name": "Hespori",
+    "version": "",
+    "ids": [
+     8583
+    ]
+   }
+  ]
+ },
+ "Hespori (A Night at the Theatre)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Hespori",
+    "version": "",
+    "ids": [
+     11192
+    ]
+   }
+  ]
+ },
+ "Ice Troll King": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ice Troll King",
+    "version": "",
+    "ids": [
+     5822
+    ]
+   }
+  ]
+ },
+ "Ice demon": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Ice demon",
+    "version": "Normal",
+    "ids": [
+     7584
+    ]
+   },
+   {
+    "name": "Ice demon",
+    "version": "Challenge Mode",
+    "ids": [
+     7585
+    ]
+   }
+  ]
+ },
+ "Ithoi the Navigator": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ithoi the Navigator",
+    "version": "",
+    "ids": [
+     7964
+    ]
+   }
+  ]
+ },
+ "JalTok-Jad": {
+  "section": "",
+  "versions": [
+   {
+    "name": "JalTok-Jad",
+    "version": "",
+    "ids": [
+     7700,
+     7704,
+     10623
+    ]
+   }
+  ]
+ },
+ "Jhallan": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Jhallan",
+    "version": "",
+    "ids": [
+     12353,
+     12354
+    ]
+   },
+   {
+    "name": "Jhallan",
+    "version": "",
+    "ids": [
+     12353,
+     12354
+    ]
+   }
+  ]
+ },
+ "Judge of Yama (A Kingdom Divided)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Judge of Yama",
+    "version": "",
+    "ids": [
+     10936,
+     10938
+    ]
+   }
+  ]
+ },
+ "Jungle Demon": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Jungle Demon",
+    "version": "",
+    "ids": [
+     1443
+    ]
+   }
+  ]
+ },
+ "Justiciar Zachariah": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Justiciar Zachariah",
+    "version": "",
+    "ids": [
+     5977,
+     7858
+    ]
+   }
+  ]
+ },
+ "K'ril Tsutsaroth": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "K'ril Tsutsaroth",
+    "version": "",
+    "ids": [
+     3129
+    ]
+   }
+  ]
+ },
+ "Kalphite Queen": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Kalphite Queen",
+    "version": "Airborne",
+    "ids": [
+     965,
+     4304
+    ]
+   },
+   {
+    "name": "Kalphite Queen",
+    "version": "Crawling",
+    "ids": [
+     963,
+     4303
+    ]
+   }
+  ]
+ },
+ "Kamil": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Kamil",
+    "version": "",
+    "ids": [
+     3458
+    ]
+   }
+  ]
+ },
+ "Karamel": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Karamel",
+    "version": "",
+    "ids": [
+     4882
+    ]
+   }
+  ]
+ },
+ "Karil the Tainted": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Karil the Tainted",
+    "version": "",
+    "ids": [
+     1675
+    ]
+   }
+  ]
+ },
+ "Kasonde": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Kasonde",
+    "version": "",
+    "ids": [
+     12262,
+     12263
+    ]
+   }
+  ]
+ },
+ "Kasonde the Craven": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Kasonde the Craven",
+    "version": "",
+    "ids": [
+     12331,
+     12332
+    ]
+   }
+  ]
+ },
+ "Keef": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Keef",
+    "version": "",
+    "ids": [
+     7104,
+     7105
+    ]
+   }
+  ]
+ },
+ "Kephri": {
+  "section": "Tombs of Amascut",
+  "versions": [
+   {
+    "name": "Kephri",
+    "version": "Aggressive",
+    "ids": [
+     11721
+    ]
+   },
+   {
+    "name": "Kephri",
+    "version": "Shielded",
+    "ids": [
+     11719
+    ]
+   }
+  ]
+ },
+ "Ketla the Unworthy": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ketla the Unworthy",
+    "version": "Shadow Clone",
+    "ids": [
+     12330
+    ]
+   },
+   {
+    "name": "Ketla the Unworthy",
+    "version": "Regular",
+    "ids": [
+     12329
+    ]
+   }
+  ]
+ },
+ "Khazard Ogre": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Khazard Ogre",
+    "version": "",
+    "ids": [
+     1225
+    ]
+   }
+  ]
+ },
+ "Khazard Scorpion": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Khazard Scorpion",
+    "version": "",
+    "ids": [
+     1226
+    ]
+   }
+  ]
+ },
+ "Khazard warlord": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Khazard warlord",
+    "version": "",
+    "ids": [
+     7621,
+     7622
+    ]
+   }
+  ]
+ },
+ "King Black Dragon": {
+  "section": "Wilderness bosses",
+  "versions": [
+   {
+    "name": "King Black Dragon",
+    "version": "",
+    "ids": [
+     239,
+     2642
+    ]
+   }
+  ]
+ },
+ "King Roald": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "King Roald",
+    "version": "",
+    "ids": [
+     4163
+    ]
+   }
+  ]
+ },
+ "King Snagwort": {
+  "section": "Event bosses",
+  "versions": [
+   {
+    "name": "King Snagwort",
+    "version": "",
+    "ids": []
+   }
+  ]
+ },
+ "Kob": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Kob",
+    "version": "",
+    "ids": [
+     7106,
+     7107
+    ]
+   }
+  ]
+ },
+ "Kolodion": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Kolodion",
+    "version": "Demon",
+    "ids": [
+     1609
+    ]
+   },
+   {
+    "name": "Kolodion",
+    "version": "Spider",
+    "ids": [
+     1607
+    ]
+   },
+   {
+    "name": "Kolodion",
+    "version": "Ghost",
+    "ids": [
+     1608
+    ]
+   },
+   {
+    "name": "Kolodion",
+    "version": "Human",
+    "ids": [
+     1605,
+     1603,
+     1604
+    ]
+   },
+   {
+    "name": "Kolodion",
+    "version": "Ogre",
+    "ids": [
+     1606
+    ]
+   }
+  ]
+ },
+ "Koschei the deathless": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Koschei the deathless",
+    "version": "",
+    "ids": [
+     3897
+    ]
+   },
+   {
+    "name": "Koschei the deathless",
+    "version": "",
+    "ids": [
+     3898
+    ]
+   },
+   {
+    "name": "Koschei the deathless",
+    "version": "",
+    "ids": [
+     3899
+    ]
+   },
+   {
+    "name": "Koschei the deathless",
+    "version": "",
+    "ids": [
+     3900
+    ]
+   }
+  ]
+ },
+ "Kraken": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Kraken",
+    "version": "Kraken",
+    "ids": [
+     494
+    ]
+   },
+   {
+    "name": "Whirlpool",
+    "version": "Whirlpool",
+    "ids": [
+     496
+    ]
+   }
+  ]
+ },
+ "Kree'arra": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Kree'arra",
+    "version": "Normal",
+    "ids": [
+     3162
+    ]
+   }
+  ]
+ },
+ "Kruk": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Kruk",
+    "version": "",
+    "ids": [
+     6805
+    ]
+   }
+  ]
+ },
+ "Lowerniel Drakan": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Lowerniel Drakan",
+    "version": "",
+    "ids": [
+     16204
+    ]
+   }
+  ]
+ },
+ "Lucius": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Lucius",
+    "version": "",
+    "ids": [
+     14363
+    ]
+   }
+  ]
+ },
+ "Mad Angel": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Mad Angel",
+    "version": "Quest",
+    "ids": [
+     16309,
+     16311
+    ]
+   },
+   {
+    "name": "Mad Angel",
+    "version": "Post-quest",
+    "ids": [
+     16305,
+     16307
+    ]
+   }
+  ]
+ },
+ "Maggot King": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Maggot King",
+    "version": "Roaring",
+    "ids": [
+     15742
+    ]
+   },
+   {
+    "name": "Maggot King",
+    "version": "Nearby",
+    "ids": [
+     15742
+    ]
+   },
+   {
+    "name": "Maggot King",
+    "version": "Far",
+    "ids": [
+     15742
+    ]
+   }
+  ]
+ },
+ "Me": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Me",
+    "version": "Type B",
+    "ids": [
+     786
+    ]
+   },
+   {
+    "name": "Me",
+    "version": "Type A",
+    "ids": [
+     785
+    ]
+   }
+  ]
+ },
+ "Melzar the Mad": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Melzar the Mad",
+    "version": "",
+    "ids": [
+     823
+    ]
+   }
+  ]
+ },
+ "Moia": {
+  "section": "The Fractured Archive",
+  "versions": [
+   {
+    "name": "Moia",
+    "version": "",
+    "ids": [
+     16667
+    ]
+   }
+  ]
+ },
+ "Moss Guardian": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Moss Guardian",
+    "version": "",
+    "ids": [
+     891
+    ]
+   }
+  ]
+ },
+ "Muttadile": {
+  "section": "Chambers of Xeric",
+  "versions": [
+   {
+    "name": "Muttadile",
+    "version": "Small",
+    "ids": [
+     7562
+    ]
+   },
+   {
+    "name": "Muttadile",
+    "version": "Large (Challenge Mode)",
+    "ids": [
+     7561,
+     7563
+    ]
+   },
+   {
+    "name": "Muttadile",
+    "version": "Small (Challenge Mode)",
+    "ids": [
+     7562
+    ]
+   },
+   {
+    "name": "Muttadile",
+    "version": "Large",
+    "ids": [
+     7561,
+     7563
+    ]
+   }
+  ]
+ },
+ "Mysterious Figure": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Mysterious Figure",
+    "version": "",
+    "ids": [
+     12300,
+     12301
+    ]
+   }
+  ]
+ },
+ "Nazastarool": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Nazastarool",
+    "version": "Ghost",
+    "ids": [
+     5355
+    ]
+   },
+   {
+    "name": "Nazastarool",
+    "version": "Skeleton",
+    "ids": [
+     5354
+    ]
+   },
+   {
+    "name": "Nazastarool",
+    "version": "Zombie",
+    "ids": [
+     5353
+    ]
+   }
+  ]
+ },
+ "Nex": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Nex",
+    "version": "",
+    "ids": [
+     11278,
+     11279,
+     11280,
+     11281,
+     11282
+    ]
+   }
+  ]
+ },
+ "Nezikchened": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Nezikchened",
+    "version": "",
+    "ids": [
+     3962
+    ]
+   }
+  ]
+ },
+ "Nylocas Vasilias": {
+  "section": "Theatre of Blood",
+  "versions": [
+   {
+    "name": "Nylocas Vasilias",
+    "version": "Normal",
+    "ids": [
+     8354,
+     8355,
+     8356,
+     8357
+    ]
+   },
+   {
+    "name": "Nylocas Vasilias",
+    "version": "Hard",
+    "ids": [
+     10807,
+     10808,
+     10809,
+     10810
+    ]
+   },
+   {
+    "name": "Nylocas Vasilias",
+    "version": "Entry",
+    "ids": [
+     10786,
+     10787,
+     10788,
+     10789
+    ]
+   }
+  ]
+ },
+ "Obor": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Obor",
+    "version": "",
+    "ids": [
+     7416
+    ]
+   }
+  ]
+ },
+ "Ocellus": {
+  "section": "The Fractured Archive",
+  "versions": [
+   {
+    "name": "Ocellus",
+    "version": "Phase 1",
+    "ids": [
+     16673,
+     16674
+    ]
+   },
+   {
+    "name": "Ocellus",
+    "version": "Phase 2",
+    "ids": [
+     16675,
+     16676
+    ]
+   },
+   {
+    "name": "Ocellus",
+    "version": "Phase 3",
+    "ids": [
+     16677
+    ]
+   }
+  ]
+ },
+ "Penance Queen": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Penance Queen",
+    "version": "",
+    "ids": [
+     5775
+    ]
+   }
+  ]
+ },
+ "Persten the Deceitful": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Persten the Deceitful",
+    "version": "",
+    "ids": [
+     12333
+    ]
+   }
+  ]
+ },
+ "Pestilent Bloat": {
+  "section": "Theatre of Blood",
+  "versions": [
+   {
+    "name": "Pestilent Bloat",
+    "version": "Normal",
+    "ids": [
+     8359
+    ]
+   },
+   {
+    "name": "Pestilent Bloat",
+    "version": "Hard",
+    "ids": [
+     10813
+    ]
+   },
+   {
+    "name": "Pestilent Bloat",
+    "version": "Entry",
+    "ids": [
+     10812
+    ]
+   }
+  ]
+ },
+ "Phantom Muspah": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Phantom Muspah",
+    "version": "Teleporting",
+    "ids": [
+     12082
+    ]
+   },
+   {
+    "name": "Phantom Muspah",
+    "version": "Melee",
+    "ids": [
+     12078
+    ]
+   },
+   {
+    "name": "Phantom Muspah",
+    "version": "Shielded",
+    "ids": [
+     12079
+    ]
+   },
+   {
+    "name": "Phantom Muspah",
+    "version": "Post-shield",
+    "ids": [
+     12080
+    ]
+   },
+   {
+    "name": "Phantom Muspah",
+    "version": "Ranged",
+    "ids": [
+     12077
+    ]
+   }
+  ]
+ },
+ "Phosani's Nightmare": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Phosani's Nightmare",
+    "version": "",
+    "ids": [
+     9416,
+     9417,
+     9418,
+     9419,
+     9420,
+     9421,
+     9422,
+     9424,
+     11153,
+     11154,
+     11155
+    ]
+   }
+  ]
+ },
+ "Porazdir": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Porazdir",
+    "version": "",
+    "ids": [
+     7515,
+     7860
+    ]
+   }
+  ]
+ },
+ "Prince Itzla Arkan": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Prince Itzla Arkan",
+    "version": "",
+    "ids": [
+     13784,
+     13785
+    ]
+   }
+  ]
+ },
+ "Ranis Drakan": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ranis Drakan",
+    "version": "",
+    "ids": [
+     8242,
+     8243,
+     8244,
+     8245,
+     8246,
+     8247
+    ]
+   },
+   {
+    "name": "Ranis Drakan",
+    "version": "",
+    "ids": [
+     8248
+    ]
+   }
+  ]
+ },
+ "Respiratory system": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Respiratory system",
+    "version": "",
+    "ids": [
+     5914
+    ]
+   }
+  ]
+ },
+ "Revenant maledictus": {
+  "section": "Wilderness bosses",
+  "versions": [
+   {
+    "name": "Revenant maledictus",
+    "version": "",
+    "ids": [
+     11246
+    ]
+   }
+  ]
+ },
+ "Robert the Strong": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Robert the Strong",
+    "version": "",
+    "ids": [
+     8057
+    ]
+   }
+  ]
+ },
+ "Ræun": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ræun",
+    "version": "",
+    "ids": [
+     16944
+    ]
+   }
+  ]
+ },
+ "Salarin the twisted": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Salarin the twisted",
+    "version": "",
+    "ids": [
+     304
+    ]
+   }
+  ]
+ },
+ "Sand Snake": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Sand Snake",
+    "version": "",
+    "ids": [
+     7903
+    ]
+   }
+  ]
+ },
+ "Sarachnis": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Sarachnis",
+    "version": "",
+    "ids": [
+     8713
+    ]
+   }
+  ]
+ },
+ "Scorpia": {
+  "section": "Wilderness bosses",
+  "versions": [
+   {
+    "name": "Scorpia",
+    "version": "",
+    "ids": [
+     6615
+    ]
+   }
+  ]
+ },
+ "Scurrius": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Scurrius",
+    "version": "Solo",
+    "ids": [
+     7222
+    ]
+   },
+   {
+    "name": "Scurrius",
+    "version": "Group",
+    "ids": [
+     7221
+    ]
+   }
+  ]
+ },
+ "Sea Troll Queen": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Sea Troll Queen",
+    "version": "",
+    "ids": [
+     4315
+    ]
+   }
+  ]
+ },
+ "Shellbane gryphon": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Shellbane gryphon",
+    "version": "Quest",
+    "ids": [
+     15010
+    ]
+   },
+   {
+    "name": "Shellbane gryphon",
+    "version": "Post-quest",
+    "ids": [
+     14860
+    ]
+   }
+  ]
+ },
+ "Sigmund": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Sigmund",
+    "version": "",
+    "ids": [
+     990,
+     991,
+     992,
+     993,
+     994,
+     4328
+    ]
+   },
+   {
+    "name": "Sigmund",
+    "version": "",
+    "ids": [
+     5139,
+     5142,
+     5143,
+     5144,
+     5145,
+     5146,
+     5329
+    ]
+   }
+  ]
+ },
+ "Sir Leye": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Sir Leye",
+    "version": "",
+    "ids": [
+     4682
+    ]
+   }
+  ]
+ },
+ "Sir Mordred": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Sir Mordred",
+    "version": "",
+    "ids": [
+     3527
+    ]
+   }
+  ]
+ },
+ "Skeletal Horror": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Skeletal Horror",
+    "version": "",
+    "ids": [
+     16912,
+     16913
+    ]
+   }
+  ]
+ },
+ "Skeleton Hellhound": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Skeleton Hellhound",
+    "version": "",
+    "ids": [
+     5054
+    ]
+   }
+  ]
+ },
+ "Skotizo": {
+  "section": "Sporadic bosses",
+  "versions": [
+   {
+    "name": "Skotizo",
+    "version": "",
+    "ids": [
+     7286
+    ]
+   }
+  ]
+ },
+ "Slagilith": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Slagilith",
+    "version": "",
+    "ids": [
+     1362,
+     1364
+    ]
+   }
+  ]
+ },
+ "Slash Bash": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Slash Bash",
+    "version": "",
+    "ids": [
+     882
+    ]
+   }
+  ]
+ },
+ "Slug Prince": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Slug Prince",
+    "version": "",
+    "ids": [
+     4797
+    ]
+   }
+  ]
+ },
+ "Sol Heredit": {
+  "section": "Minigame bosses",
+  "versions": [
+   {
+    "name": "Sol Heredit",
+    "version": "",
+    "ids": [
+     12821
+    ]
+   }
+  ]
+ },
+ "Sotetseg": {
+  "section": "Theatre of Blood",
+  "versions": [
+   {
+    "name": "Sotetseg",
+    "version": "Normal",
+    "ids": [
+     8387,
+     8388
+    ]
+   },
+   {
+    "name": "Sotetseg",
+    "version": "Hard",
+    "ids": [
+     10867,
+     10868
+    ]
+   },
+   {
+    "name": "Sotetseg",
+    "version": "Entry",
+    "ids": [
+     10864,
+     10865
+    ]
+   }
+  ]
+ },
+ "Spindel": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Spindel",
+    "version": "",
+    "ids": [
+     11998
+    ]
+   }
+  ]
+ },
+ "Strange Creature": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Strange Creature",
+    "version": "Teleporting",
+    "ids": [
+     12081
+    ]
+   },
+   {
+    "name": "Strange Creature",
+    "version": "Melee",
+    "ids": [
+     12074
+    ]
+   },
+   {
+    "name": "Strange Creature",
+    "version": "Shielded",
+    "ids": [
+     12075
+    ]
+   },
+   {
+    "name": "Strange Creature",
+    "version": "Post-shield",
+    "ids": [
+     12076
+    ]
+   },
+   {
+    "name": "Strange Creature",
+    "version": "Ranged",
+    "ids": [
+     12073
+    ]
+   }
+  ]
+ },
+ "Surok Magis": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Surok Magis",
+    "version": "",
+    "ids": [
+     13482
+    ]
+   }
+  ]
+ },
+ "Tanglefoot": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Tanglefoot",
+    "version": "",
+    "ids": [
+     5848
+    ]
+   }
+  ]
+ },
+ "Tarn": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Mutant tarn",
+    "version": "",
+    "ids": [
+     6477
+    ]
+   },
+   {
+    "name": "Tarn",
+    "version": "",
+    "ids": [
+     6476
+    ]
+   }
+  ]
+ },
+ "Tekton": {
+  "section": "Chambers of Xeric",
+  "versions": [
+   {
+    "name": "Tekton (enraged)",
+    "version": "Enraged",
+    "ids": [
+     7543
+    ]
+   },
+   {
+    "name": "Tekton (enraged)",
+    "version": "Enraged (Challenge Mode)",
+    "ids": [
+     7544
+    ]
+   },
+   {
+    "name": "Tekton",
+    "version": "Normal (Challenge Mode)",
+    "ids": [
+     7545
+    ]
+   },
+   {
+    "name": "Tekton",
+    "version": "Normal",
+    "ids": [
+     7540,
+     7541,
+     7542
+    ]
+   }
+  ]
+ },
+ "Tentacle (Abyssal Sire)": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Tentacle",
+    "version": "",
+    "ids": [
+     5912
+    ]
+   }
+  ]
+ },
+ "The Draugen": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Draugen",
+    "version": "",
+    "ids": [
+     3922
+    ]
+   }
+  ]
+ },
+ "The Everlasting": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Everlasting",
+    "version": "",
+    "ids": [
+     3474
+    ]
+   }
+  ]
+ },
+ "The Forsaken Assassin": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Forsaken Assassin",
+    "version": "",
+    "ids": [
+     12328
+    ]
+   }
+  ]
+ },
+ "The Hueycoatl": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "The Hueycoatl",
+    "version": "Normal",
+    "ids": [
+     14009,
+     14010,
+     14013
+    ]
+   },
+   {
+    "name": "The Hueycoatl",
+    "version": "Shielded",
+    "ids": [
+     14011
+    ]
+   },
+   {
+    "name": "The Hueycoatl",
+    "version": "Defeated",
+    "ids": [
+     14012
+    ]
+   },
+   {
+    "name": "Hueycoatl body",
+    "version": "",
+    "ids": [
+     14017
+    ]
+   },
+   {
+    "name": "Hueycoatl tail (broken)",
+    "version": "Broken",
+    "ids": [
+     14015
+    ]
+   },
+   {
+    "name": "Hueycoatl tail",
+    "version": "Normal",
+    "ids": [
+     14014
+    ]
+   }
+  ]
+ },
+ "The Illusive": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Illusive",
+    "version": "",
+    "ids": [
+     3476
+    ]
+   }
+  ]
+ },
+ "The Inadequacy": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Inadequacy",
+    "version": "",
+    "ids": [
+     3473
+    ]
+   }
+  ]
+ },
+ "The Kendal": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Kendal",
+    "version": "",
+    "ids": [
+     1377,
+     1378
+    ]
+   }
+  ]
+ },
+ "The Leviathan": {
+  "section": "The Forgotten Four",
+  "versions": [
+   {
+    "name": "The Leviathan",
+    "version": "Quest",
+    "ids": [
+     12215,
+     12219
+    ]
+   },
+   {
+    "name": "The Leviathan",
+    "version": "Awakened",
+    "ids": [
+     12214
+    ]
+   },
+   {
+    "name": "The Leviathan",
+    "version": "Post-quest",
+    "ids": [
+     12214
+    ]
+   }
+  ]
+ },
+ "The Maiden of Sugadinti": {
+  "section": "Theatre of Blood",
+  "versions": [
+   {
+    "name": "The Maiden of Sugadinti",
+    "version": "Normal",
+    "ids": [
+     8360
+    ]
+   },
+   {
+    "name": "The Maiden of Sugadinti",
+    "version": "50% Health",
+    "ids": [
+     8362
+    ]
+   },
+   {
+    "name": "The Maiden of Sugadinti",
+    "version": "Entry Mode",
+    "ids": [
+     10814
+    ]
+   },
+   {
+    "name": "The Maiden of Sugadinti",
+    "version": "70% Health",
+    "ids": [
+     8361
+    ]
+   },
+   {
+    "name": "The Maiden of Sugadinti",
+    "version": "Hard Mode",
+    "ids": [
+     10822
+    ]
+   },
+   {
+    "name": "The Maiden of Sugadinti",
+    "version": "30% Health",
+    "ids": [
+     8363
+    ]
+   }
+  ]
+ },
+ "The Mimic": {
+  "section": "Sporadic bosses",
+  "versions": [
+   {
+    "name": "The Mimic",
+    "version": "",
+    "ids": [
+     8633
+    ]
+   }
+  ]
+ },
+ "The Nightmare": {
+  "section": "",
+  "versions": [
+   {
+    "name": "The Nightmare",
+    "version": "",
+    "ids": [
+     9425,
+     9426,
+     9427,
+     9428,
+     9429,
+     9430,
+     9431,
+     9432,
+     9433,
+     9460
+    ]
+   }
+  ]
+ },
+ "The Smorks": {
+  "section": "",
+  "versions": [
+   {
+    "name": "The Smorks",
+    "version": "",
+    "ids": [
+     16641
+    ]
+   }
+  ]
+ },
+ "The Untouchable": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "The Untouchable",
+    "version": "",
+    "ids": [
+     3475
+    ]
+   }
+  ]
+ },
+ "The Whisperer": {
+  "section": "The Forgotten Four",
+  "versions": [
+   {
+    "name": "The Whisperer",
+    "version": "Quest",
+    "ids": [
+     12206,
+     12207
+    ]
+   },
+   {
+    "name": "The Whisperer",
+    "version": "Awakened",
+    "ids": [
+     12204,
+     12205
+    ]
+   },
+   {
+    "name": "The Whisperer",
+    "version": "Post-quest",
+    "ids": [
+     12204,
+     12205
+    ]
+   }
+  ]
+ },
+ "Thermonuclear smoke devil": {
+  "section": "Slayer bosses",
+  "versions": [
+   {
+    "name": "Thermonuclear smoke devil",
+    "version": "",
+    "ids": [
+     499
+    ]
+   }
+  ]
+ },
+ "Tolna": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Tolna",
+    "version": "",
+    "ids": [
+     1075,
+     16910
+    ]
+   },
+   {
+    "name": "Tolna",
+    "version": "",
+    "ids": [
+     1076,
+     16909
+    ]
+   },
+   {
+    "name": "Tolna",
+    "version": "",
+    "ids": [
+     1077,
+     16911
+    ]
+   }
+  ]
+ },
+ "Torag the Corrupted": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Torag the Corrupted",
+    "version": "",
+    "ids": [
+     1676
+    ]
+   }
+  ]
+ },
+ "Trapped Soul": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Trapped Soul",
+    "version": "",
+    "ids": [
+     8514
+    ]
+   }
+  ]
+ },
+ "Tree spirit (Lost City)": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Tree spirit",
+    "version": "",
+    "ids": [
+     1163
+    ]
+   }
+  ]
+ },
+ "Treus Dayth": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Treus Dayth",
+    "version": "",
+    "ids": [
+     3616
+    ]
+   }
+  ]
+ },
+ "Tumeken's Warden": {
+  "section": "Tombs of Amascut",
+  "versions": [
+   {
+    "name": "Tumeken's Warden",
+    "version": "Core-ejected",
+    "ids": [
+     11758
+    ]
+   },
+   {
+    "name": "Tumeken's Warden",
+    "version": "Active",
+    "ids": [
+     11756,
+     11757
+    ]
+   },
+   {
+    "name": "Tumeken's Warden",
+    "version": "Enraged",
+    "ids": [
+     11762
+    ]
+   },
+   {
+    "name": "Tumeken's Warden",
+    "version": "Invulnerable",
+    "ids": [
+     11764
+    ]
+   },
+   {
+    "name": "Tumeken's Warden",
+    "version": "Damaged",
+    "ids": [
+     11762
+    ]
+   }
+  ]
+ },
+ "TzKal-Zuk": {
+  "section": "Minigame bosses",
+  "versions": [
+   {
+    "name": "TzKal-Zuk",
+    "version": "Normal",
+    "ids": [
+     7706
+    ]
+   },
+   {
+    "name": "TzKal-Zuk",
+    "version": "Enraged",
+    "ids": [
+     7706
+    ]
+   }
+  ]
+ },
+ "TzTok-Jad": {
+  "section": "Minigame bosses",
+  "versions": [
+   {
+    "name": "TzTok-Jad",
+    "version": "",
+    "ids": [
+     3127
+    ]
+   }
+  ]
+ },
+ "Ulfric": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Ulfric",
+    "version": "",
+    "ids": [
+     4500
+    ]
+   }
+  ]
+ },
+ "Vanguard": {
+  "section": "Chambers of Xeric",
+  "versions": [
+   {
+    "name": "Vanguard",
+    "version": "Ranged",
+    "ids": [
+     7528
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "version": "Melee",
+    "ids": [
+     7527
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "version": "Moving",
+    "ids": [
+     7526
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "version": "Ranged (Challenge Mode)",
+    "ids": [
+     7528
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "version": "Melee (Challenge Mode)",
+    "ids": [
+     7527
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "version": "Magic",
+    "ids": [
+     7529
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "version": "Magic (Challenge Mode)",
+    "ids": [
+     7529
+    ]
+   }
+  ]
+ },
+ "Vardorvis": {
+  "section": "The Forgotten Four",
+  "versions": [
+   {
+    "name": "Vardorvis",
+    "version": "Quest",
+    "ids": [
+     12224,
+     12228,
+     12425
+    ]
+   },
+   {
+    "name": "Vardorvis",
+    "version": "Awakened",
+    "ids": [
+     12223,
+     12426
+    ]
+   },
+   {
+    "name": "Vardorvis",
+    "version": "Post-quest",
+    "ids": [
+     12223,
+     12426
+    ]
+   }
+  ]
+ },
+ "Vasa Nistirio": {
+  "section": "Chambers of Xeric",
+  "versions": [
+   {
+    "name": "Vasa Nistirio",
+    "version": "Normal",
+    "ids": [
+     7566,
+     7567
+    ]
+   },
+   {
+    "name": "Vasa Nistirio",
+    "version": "Challenge Mode",
+    "ids": [
+     7566,
+     7567
+    ]
+   }
+  ]
+ },
+ "Venenatis": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Venenatis",
+    "version": "",
+    "ids": [
+     6610
+    ]
+   }
+  ]
+ },
+ "Verac the Defiled": {
+  "section": "World bosses",
+  "versions": [
+   {
+    "name": "Verac the Defiled",
+    "version": "",
+    "ids": [
+     1677
+    ]
+   }
+  ]
+ },
+ "Verzik Vitur": {
+  "section": "Theatre of Blood",
+  "versions": [
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 3",
+    "ids": [
+     10835,
+     10836
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 2",
+    "ids": [
+     10833,
+     10834
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 1",
+    "ids": [
+     10830,
+     10831,
+     10832
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 3",
+    "ids": [
+     8374,
+     8375
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 1",
+    "ids": [
+     8369,
+     8370,
+     8371
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 2",
+    "ids": [
+     8372,
+     8373
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 3",
+    "ids": [
+     10852,
+     10853
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 2",
+    "ids": [
+     10850,
+     10851
+    ]
+   },
+   {
+    "name": "Verzik Vitur",
+    "version": "Phase 1",
+    "ids": [
+     10847,
+     10848,
+     10849
+    ]
+   }
+  ]
+ },
+ "Vespula": {
+  "section": "Chambers of Xeric",
+  "versions": [
+   {
+    "name": "Vespula",
+    "version": "Normal",
+    "ids": [
+     7530,
+     7531,
+     7532
+    ]
+   },
+   {
+    "name": "Vespula",
+    "version": "Challenge Mode",
+    "ids": [
+     7530,
+     7531,
+     7532
+    ]
+   }
+  ]
+ },
+ "Vet'ion": {
+  "section": "",
+  "versions": [
+   {
+    "name": "Vet'ion",
+    "version": "Normal",
+    "ids": [
+     6611
+    ]
+   },
+   {
+    "name": "Vet'ion",
+    "version": "Enraged",
+    "ids": [
+     6612
+    ]
+   }
+  ]
+ },
+ "Vorkath": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Vorkath",
+    "version": "Dragon Slayer II",
+    "ids": [
+     8058,
+     8060
+    ]
+   },
+   {
+    "name": "Vorkath",
+    "version": "Post-quest",
+    "ids": [
+     8059,
+     8061
+    ]
+   }
+  ]
+ },
+ "White golem": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "White golem",
+    "version": "",
+    "ids": [
+     4743
+    ]
+   }
+  ]
+ },
+ "Witch's experiment": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Witch's experiment",
+    "version": "Skavid",
+    "ids": [
+     3996
+    ]
+   },
+   {
+    "name": "Witch's experiment (fourth form)",
+    "version": "Wolf",
+    "ids": [
+     3999
+    ]
+   },
+   {
+    "name": "Witch's experiment (second form)",
+    "version": "Spider",
+    "ids": [
+     3997
+    ]
+   },
+   {
+    "name": "Witch's experiment (third form)",
+    "version": "Bear",
+    "ids": [
+     3998
+    ]
+   }
+  ]
+ },
+ "Wyrd": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Wyrd",
+    "version": "",
+    "ids": [
+     16212
+    ]
+   }
+  ]
+ },
+ "Xamphur": {
+  "section": "Quest bosses",
+  "versions": [
+   {
+    "name": "Xamphur",
+    "version": "",
+    "ids": [
+     10954,
+     10955
+    ]
+   },
+   {
+    "name": "Xamphur",
+    "version": "",
+    "ids": [
+     10953,
+     10956
+    ]
+   }
+  ]
+ },
+ "Xarpus": {
+  "section": "Theatre of Blood",
+  "versions": [
+   {
+    "name": "Xarpus",
+    "version": "",
+    "ids": [
+     10768
+    ]
+   },
+   {
+    "name": "Xarpus",
+    "version": "",
+    "ids": [
+     8340
+    ]
+   },
+   {
+    "name": "Xarpus",
+    "version": "",
+    "ids": [
+     10772
+    ]
+   }
+  ]
+ },
+ "Xarth": {
+  "section": "The Fractured Archive",
+  "versions": [
+   {
+    "name": "Xarth",
+    "version": "",
+    "ids": [
+     16684
+    ]
+   }
+  ]
+ },
+ "Yama": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Yama",
+    "version": "Normal",
+    "ids": [
+     14176
+    ]
+   },
+   {
+    "name": "Yama",
+    "version": "Phase 3",
+    "ids": [
+     14176
+    ]
+   }
+  ]
+ },
+ "Zalcano": {
+  "section": "Skilling bosses",
+  "versions": [
+   {
+    "name": "Zalcano",
+    "version": "Weakened",
+    "ids": [
+     9050
+    ]
+   },
+   {
+    "name": "Zalcano",
+    "version": "Armoured",
+    "ids": [
+     9049
+    ]
+   }
+  ]
+ },
+ "Zebak": {
+  "section": "Tombs of Amascut",
+  "versions": [
+   {
+    "name": "Zebak",
+    "version": "Normal",
+    "ids": [
+     11730
+    ]
+   },
+   {
+    "name": "Zebak",
+    "version": "Enraged",
+    "ids": [
+     11732
+    ]
+   }
+  ]
+ },
+ "Zulrah": {
+  "section": "Instanced bosses",
+  "versions": [
+   {
+    "name": "Zulrah",
+    "version": "Serpentine",
+    "ids": [
+     2042
+    ]
+   },
+   {
+    "name": "Zulrah",
+    "version": "Magma",
+    "ids": [
+     2043
+    ]
+   },
+   {
+    "name": "Zulrah",
+    "version": "Tanzanite",
+    "ids": [
+     2044
+    ]
+   }
+  ]
+ }
+}

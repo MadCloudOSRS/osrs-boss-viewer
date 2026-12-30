@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Every Old School RuneScape boss as an animated 3D model, with its phases, looks and moves.">
+<title>OSRS Boss Viewer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ff981f' fill-rule='evenodd' d='M8 1a6 6 0 0 0-4 10.5V15h8v-3.5A6 6 0 0 0 8 1zM5.5 6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm5 0a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="viewer.js"></script>
+</head>
+<body>
+<header><h1>Boss Viewer</h1></header>
+<nav aria-label="Bosses">
+  <input id="search" type="search" placeholder="Search" aria-label="Search bosses">
+  <select id="kind" aria-label="Kind of boss"></select>
+  <div id="list"></div>
+  <small id="none" role="status"></small>
+</nav>
+<main>
+  <div id="stage">
+    <canvas id="gl" tabindex="0" role="application" aria-label="3D model of the selected boss. Arrow keys turn it, plus and minus zoom, shift with arrow keys moves it, 0 resets."></canvas>
+    <div id="title"><h2 id="name"></h2><small id="info" role="status"></small></div>
+    <div id="controls" role="group" aria-label="Camera">
+      <button type="button" id="spin" aria-pressed="false">Spin</button>
+      <button type="button" id="out" aria-label="Zoom out">−</button>
+      <button type="button" id="in" aria-label="Zoom in">+</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+  </div>
+  <div id="player" role="group" aria-label="Animation">
+    <button type="button" id="pause">Pause</button>
+    <button type="button" id="back" aria-label="Previous frame">Previous</button>
+    <button type="button" id="next" aria-label="Next frame">Next</button>
+    <small id="frame"></small>
+    <a id="wiki" target="_blank" rel="noopener noreferrer">Wiki</a>
+  </div>
+  <div id="anims" role="group" aria-label="Moves"></div>
+  <div id="skins"></div>
+</main>
+<footer>Created using intellectual property belonging to Jagex Limited under the terms of Jagex's Fan Content Policy. This content is not endorsed by or affiliated with Jagex.</footer>
+</body>
+</html>
